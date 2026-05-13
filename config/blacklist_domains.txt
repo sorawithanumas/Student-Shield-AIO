@@ -1,0 +1,361 @@
+# ==================================================
+# Blacklist Domains - เกมและเว็บไม่พึงประสงค์
+# สร้างสำหรับวิทยาลัย / ป้องกันนักเรียนเล่นเกม
+# อัปเดต: 2026-05-13
+# ==================================================
+# ⚠️ หมายเหตุ: hosts file ไม่รองรับ wildcard (*.domain.com)
+# ต้องระบุแต่ละ subdomain ทีละบรรทัด
+# หากต้องการ wildcard ให้ใช้ Pi-hole / dnsmasq แทน
+# รูปแบบ hosts:  0.0.0.0 domain.com
+# ==================================================
+
+# ========== รายการเดิม (Original) ==========
+www.roblox.com
+web.roblox.com
+roblox.com
+poki.com
+www.poki.com
+crazygames.com
+www.crazygames.com
+y8.com
+www.y8.com
+kizi.com
+www.kizi.com
+friv.com
+www.friv.com
+armorgames.com
+www.armorgames.com
+kongregate.com
+www.kongregate.com
+miniclip.com
+www.miniclip.com
+1001games.com
+now.gg
+www.now.gg
+mathplayground.com
+www.mathplayground.com
+addictinggames.com
+silvergames.com
+coolmathgames.com
+agar.io
+slither.io
+diep.io
+paper.io
+hole.io
+skribbl.io
+shellshock.io
+krunker.io
+zombs.io
+surviv.io
+moomoo.io
+store.steampowered.com
+steamcommunity.com
+epicgames.com
+www.epicgames.com
+discord.com
+www.discord.com
+garena.in.th
+www.garena.in.th
+garena.com
+pb.garena.in.th
+fconline.garena.in.th
+playvalorant.com
+www.playvalorant.com
+riotgames.com
+bluestacks.com
+www.bluestacks.com
+ldplayer.net
+www.ldplayer.net
+bignox.com
+www.bignox.com
+gameloop.com
+www.gameloop.com
+memuplay.com
+www.memuplay.com
+play.geforcenow.com
+xbox.com
+chess.com
+www.chess.com
+blooket.com
+www.blooket.com
+
+# ========== Y8 - Subdomains และ Mirror ที่พบ ==========
+# ⚠️ hosts file ไม่รองรับ wildcard ต้องระบุทีละ subdomain
+# ถ้าต้องการ wildcard ให้ใช้ Pi-hole: address=/.y8.com/0.0.0.0
+th.y8.com
+en.y8.com
+de.y8.com
+fr.y8.com
+es.y8.com
+pt.y8.com
+ar.y8.com
+pl.y8.com
+ru.y8.com
+ko.y8.com
+ja.y8.com
+zh.y8.com
+id.y8.com
+vi.y8.com
+games.y8.com
+api.y8.com
+cdn.y8.com
+# Y8 .in.th - มีอยู่จริง traffic ไทย 99.8%
+y8.in.th
+www.y8.in.th
+# Y8-thai mirror
+y8-thai.com
+www.y8-thai.com
+
+# ========== เว็บเกม Browser เพิ่มเติม ==========
+gamepix.com
+www.gamepix.com
+itch.io
+www.itch.io
+classic.minecraft.net
+ev.io
+www.ev.io
+venge.io
+www.venge.io
+kour.io
+www.kour.io
+kirka.io
+www.kirka.io
+iogames.space
+www.iogames.space
+gamedistribution.com
+www.gamedistribution.com
+1001games.net
+www.1001games.net
+www.addictinggames.com
+www.silvergames.com
+smashkarts.io
+www.smashkarts.io
+warbrokers.io
+www.warbrokers.io
+zombsroyale.io
+www.zombsroyale.io
+gartic.io
+www.gartic.io
+wormate.io
+www.wormate.io
+yohoho.io
+www.yohoho.io
+lordz.io
+www.lordz.io
+splix.io
+www.splix.io
+wings.io
+www.wings.io
+starblast.io
+www.starblast.io
+defly.io
+www.defly.io
+nitrome.com
+www.nitrome.com
+gamesnacks.com
+www.gamesnacks.com
+playhop.com
+www.playhop.com
+miniplay.com
+www.miniplay.com
+arkadium.com
+www.arkadium.com
+developer.crazygames.com
+app.poki.com
+games.poki.com
+
+# ========== เกม .io จาก Poki Top Charts ==========
+vectaria.io
+www.vectaria.io
+tribals.io
+www.tribals.io
+lurkers.io
+www.lurkers.io
+cryzen.io
+www.cryzen.io
+repuls.io
+www.repuls.io
+blockpost.net
+www.blockpost.net
+subwaysurfers.com
+www.subwaysurfers.com
+retrobowl.com
+www.retrobowl.com
+
+# ========== Cloud Gaming ==========
+boosteroid.com
+www.boosteroid.com
+luna.amazon.com
+shadow.tech
+www.shadow.tech
+playkey.net
+www.playkey.net
+vortex.gg
+www.vortex.gg
+antstream.com
+www.antstream.com
+
+# ========== แพลตฟอร์มเกมและ Launcher ==========
+battle.net
+us.battle.net
+asia.battle.net
+origin.com
+www.origin.com
+ea.com
+www.ea.com
+ubisoft.com
+www.ubisoft.com
+uplay.ubisoft.com
+gog.com
+www.gog.com
+bethesda.net
+www.bethesda.net
+minecraft.net
+www.minecraft.net
+www.xbox.com
+nexon.com
+www.nexon.com
+nexon.net
+www.nexon.net
+www.garena.com
+
+# ========== เกม Free-to-Play ยอดนิยมในไทย ==========
+# Genshin Impact / HoYoverse
+hoyoverse.com
+www.hoyoverse.com
+genshin.hoyoverse.com
+mihoyo.com
+www.mihoyo.com
+hoyolab.com
+www.hoyolab.com
+honkaistarrail.hoyoverse.com
+honkaiimpact3.hoyoverse.com
+
+# Valorant / League of Legends
+leagueoflegends.com
+www.leagueoflegends.com
+wildrift.leagueoflegends.com
+
+# Fortnite
+fortnite.com
+www.fortnite.com
+
+# Apex Legends
+playapex.com
+www.playapex.com
+
+# PUBG / ROV / Free Fire
+pubg.com
+www.pubg.com
+rov.garena.in.th
+ff.garena.in.th
+freefire.garena.com
+codm.garena.com
+pointblank.garena.in.th
+
+# Warframe
+warframe.com
+www.warframe.com
+
+# Marvel Rivals / Delta Force
+marvelrivals.com
+www.marvelrivals.com
+deltaforce.game
+www.deltaforce.game
+
+# ========== เกม FPS / Online ==========
+callofduty.com
+www.callofduty.com
+activision.com
+www.activision.com
+warthunder.com
+www.warthunder.com
+worldofwarcraft.com
+www.worldofwarcraft.com
+worldoftanks.com
+www.worldoftanks.com
+
+# ========== Streaming เกม / ดูคนเล่นเกม ==========
+twitch.tv
+www.twitch.tv
+trovo.live
+www.trovo.live
+kick.com
+www.kick.com
+nimo.tv
+www.nimo.tv
+gaming.facebook.com
+
+# ========== VPN (ป้องกันการเลี่ยง Blacklist) ==========
+protonvpn.com
+www.protonvpn.com
+nordvpn.com
+www.nordvpn.com
+tunnelbear.com
+www.tunnelbear.com
+expressvpn.com
+www.expressvpn.com
+surfshark.com
+www.surfshark.com
+cyberghostvpn.com
+www.cyberghostvpn.com
+ipvanish.com
+www.ipvanish.com
+hotspotshield.com
+www.hotspotshield.com
+ultrasurf.us
+www.ultrasurf.us
+hide.me
+www.hide.me
+vpnbook.com
+www.vpnbook.com
+windscribe.com
+www.windscribe.com
+
+# ========== เกม Casual / เด็กผู้หญิง ==========
+funnygames.com
+www.funnygames.com
+agame.com
+www.agame.com
+gamesgames.com
+www.gamesgames.com
+girlsgogames.com
+www.girlsgogames.com
+dressupgames.com
+www.dressupgames.com
+habbo.com
+www.habbo.com
+zepeto.me
+www.zepeto.me
+
+# ==================================================
+# Pi-hole / dnsmasq Wildcard Format (แนะนำใช้แทน hosts)
+# ใช้แทนการระบุทีละ subdomain ได้เลย
+# ==================================================
+# address=/.roblox.com/0.0.0.0
+# address=/.y8.com/0.0.0.0
+# address=/.poki.com/0.0.0.0
+# address=/.crazygames.com/0.0.0.0
+# address=/.kizi.com/0.0.0.0
+# address=/.friv.com/0.0.0.0
+# address=/.kongregate.com/0.0.0.0
+# address=/.miniclip.com/0.0.0.0
+# address=/.now.gg/0.0.0.0
+# address=/.itch.io/0.0.0.0
+# address=/.hoyoverse.com/0.0.0.0
+# address=/.mihoyo.com/0.0.0.0
+# address=/.garena.in.th/0.0.0.0
+# address=/.garena.com/0.0.0.0
+# address=/.epicgames.com/0.0.0.0
+# address=/.steampowered.com/0.0.0.0
+# address=/.riotgames.com/0.0.0.0
+# address=/.leagueoflegends.com/0.0.0.0
+# address=/.bluestacks.com/0.0.0.0
+# address=/.ldplayer.net/0.0.0.0
+# address=/.bignox.com/0.0.0.0
+# address=/.memuplay.com/0.0.0.0
+# address=/.twitch.tv/0.0.0.0
+# address=/.discord.com/0.0.0.0
+# address=/.nordvpn.com/0.0.0.0
+# address=/.protonvpn.com/0.0.0.0
+# address=/.expressvpn.com/0.0.0.0

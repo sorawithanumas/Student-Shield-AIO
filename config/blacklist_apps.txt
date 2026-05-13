@@ -1,0 +1,226 @@
+# ==================================================
+# Blacklist .EXE Files - โปรแกรมที่ไม่อนุญาตให้รันในวิทยาลัย
+# ใช้สำหรับ: Group Policy (Software Restriction / AppLocker)
+#             หรือ Endpoint Security เช่น ESET, Kaspersky
+# อัปเดต: 2026-05-13
+# ==================================================
+# วิธีใช้:
+# [1] AppLocker (Windows): นำชื่อ .exe ไปตั้งใน Deny Rule
+# [2] Group Policy > Software Restriction Policies > Additional Rules
+# [3] ESET / Kaspersky / Trend Micro: นำไปใส่ Application Blacklist
+# ==================================================
+
+# ========== Game Launchers / Platforms ==========
+Steam.exe
+steamwebhelper.exe
+EpicGamesLauncher.exe
+EpicWebHelper.exe
+GalaxyClient.exe
+BattleNet.exe
+Battle.net Launcher.exe
+OculusClient.exe
+UbisoftConnect.exe
+UplayWebCore.exe
+GogGalaxy.exe
+Bethesda.net_Launcher.exe
+BethesdaNetLauncher.exe
+BethesdaNetHelper.exe
+origin.exe
+OriginWebHelperService.exe
+EADesktop.exe
+EABackgroundService.exe
+NCSoft.exe
+nexon.exe
+
+# ========== Android Emulator ==========
+HD-Player.exe
+BlueStacks.exe
+BlueStacksHelper.exe
+BlueStacksMSI.exe
+LDPlayer.exe
+LDMultiPlayer.exe
+LDVBoxHeadless.exe
+Nox.exe
+NoxVMHandle.exe
+Nox64.exe
+MEmu.exe
+MemuHeadless.exe
+MEmuConsole.exe
+GameLoop.exe
+TxGameAssistant.exe
+MuMuVMMHeadless.exe
+MuMuPlayer.exe
+MuMuVMMSVC.exe
+YouWaveClient.exe
+AndY.exe
+
+# ========== เกมออนไลน์ยอดนิยมในไทย ==========
+# Garena / ROV / Free Fire
+GarenaClient.exe
+GarenaLauncher.exe
+RoVGame.exe
+FreeFireTH.exe
+PBLauncher.exe
+PointBlank.exe
+FCOnline.exe
+RoFL.exe
+
+# Valorant / Riot
+VALORANT.exe
+RiotClientServices.exe
+RiotClientUxRenderer.exe
+LeagueClient.exe
+LeagueClientUx.exe
+League of Legends.exe
+WildRift.exe
+vgc.exe
+
+# Genshin Impact / HoYoverse
+GenshinImpact.exe
+launcher.exe
+HYP.exe
+StarRail.exe
+ZZZ.exe
+
+# PUBG
+TslGame.exe
+PUBG.exe
+
+# Free Fire
+Garena Free Fire.exe
+
+# Call of Duty / Activision
+cod.exe
+ModernWarfare.exe
+Warzone.exe
+BlackOpsColdWar.exe
+activisionlauncher.exe
+
+# Counter-Strike / Valve
+cs2.exe
+csgo.exe
+hl2.exe
+
+# Fortnite
+FortniteClient-Win64-Shipping.exe
+FortniteLauncher.exe
+
+# Apex Legends
+r5apex.exe
+EAAntiCheat.exe
+
+# Marvel Rivals / Delta Force
+MarvelRivals.exe
+DeltaForce.exe
+
+# Warframe
+Warframe.exe
+Warframe.x64.exe
+
+# Roblox
+RobloxPlayerLauncher.exe
+RobloxPlayerBeta.exe
+RobloxStudio.exe
+WebRobloxPlayerLauncher.exe
+
+# Minecraft
+javaw.exe
+Minecraft.exe
+MinecraftLauncher.exe
+MultiMC.exe
+ATLauncher.exe
+TLauncher.exe
+Prism Launcher.exe
+
+# World of Warcraft / Blizzard
+Wow.exe
+WowT.exe
+Wow-64.exe
+Hearthstone.exe
+Overwatch.exe
+Overwatch2.exe
+Diablo IV.exe
+HeroesOfTheStorm.exe
+
+# Genshin / Honkai
+BH3.exe
+honkai.exe
+
+# ========== เกม FPS / Battle Royale อื่นๆ ==========
+WarThunder.exe
+WorldOfTanks.exe
+WorldOfWarships.exe
+wot.exe
+Crossfire.exe
+CrossfireClient.exe
+
+# ========== Browser Games / Runtime ที่ใช้เล่นเกม ==========
+# Flash / Unity / Java runtimes (อาจต้องพิจารณา)
+flashplayer.exe
+javaws.exe
+java.exe
+
+# ========== Screen Recording / Streaming (ป้องกันการ cheat ใน exam) ==========
+obs64.exe
+obs32.exe
+OBS.exe
+Streamlabs OBS.exe
+XSplit.Gamecaster.exe
+XSplitGamecaster.bp.exe
+Bandicam.exe
+Fraps.exe
+DxTory.exe
+GeForce Experience.exe
+ShadowPlay.exe
+Medal.exe
+
+# ========== VPN / Proxy (เลี่ยง Blacklist) ==========
+nordvpn-service.exe
+NordVPN.exe
+ProtonVPN.exe
+ExpressVPN.exe
+Surfshark.exe
+CyberghostVPN.exe
+Tunnelbear.exe
+Hotspot Shield.exe
+Windscribe.exe
+psiphon3.exe
+Psiphon.exe
+ultrasurf.exe
+lantern.exe
+Tor.exe
+torbrowser.exe
+
+# ========== Remote Desktop / AnyDesk / TeamViewer (ป้องกัน Remote เล่นเกมจากนอก) ==========
+AnyDesk.exe
+TeamViewer.exe
+TeamViewer_Service.exe
+mstsc.exe
+tv_w32.exe
+tv_x64.exe
+vncagent.exe
+vncserver.exe
+vncviewer.exe
+
+# ========== Cheating / Hacking Tools ==========
+cheatengine-x86_64.exe
+CheatEngine.exe
+ollydbg.exe
+x64dbg.exe
+x32dbg.exe
+ProcessHacker.exe
+ExtremeDumper.exe
+aimbot.exe
+wallhack.exe
+
+# ========== Cryptocurrency Mining (ป้องกัน crypto miner) ==========
+xmrig.exe
+xmr-stak.exe
+cgminer.exe
+bfgminer.exe
+PhoenixMiner.exe
+T-Rex.exe
+NiceHash.exe
+NiceHashMiner.exe
+NBMiner.exe
+GMiner.exe

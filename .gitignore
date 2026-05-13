@@ -1,0 +1,15 @@
+# Log files
+logs/*.log
+
+# Windows system
+Thumbs.db
+desktop.ini
+*.tmp
+
+# Backup files
+*.bak
+
+# Editor files
+*.swp
+*.swo
+*~
