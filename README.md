@@ -12,8 +12,8 @@
 
 | Module | Description | Method |
 |---|---|---|
-| 🚫 **App Blocking** | บล็อก .exe เกม, Emulators (53+ โปรแกรม) | Registry `DisallowRun` Policy |
-| 🌐 **Web Filtering** | ปิดกั้นเว็บเกม/โซเชียล (68+ โดเมน) | DNS/Hosts file redirect |
+| 🚫 **App Blocking** | บล็อก .exe เกม, Emulators, และเครื่องมือโกง (120+ รายการ) | Registry `DisallowRun` Policy |
+| 🌐 **Web Filtering** | ปิดกั้นเว็บเกม, Cloud Gaming, และโซเชียล (200+ โดเมน) | DNS/Hosts file redirect |
 | 🖼️ **Wallpaper Lock** | บังคับ Desktop/Lock Screen ของสถาบัน | Registry Group Policy |
 | 🔒 **System Hardening** | ปิด TaskMgr, CMD, RegEdit, Control Panel | Registry Policy Keys |
 | 🔌 **USB Control** | ปิด USB Storage (Mouse/KB ยังใช้ได้) | USBSTOR Service |
@@ -22,6 +22,15 @@
 | 🔑 **PIN Protection** | ป้องกัน Unlock ด้วยรหัส PIN | Config file |
 | 📝 **Activity Logging** | บันทึกทุก action พร้อม timestamp | Log file |
 | 📁 **Stealth Mode** | ซ่อนโฟลเดอร์ระบบจากนักเรียน | Hidden attribute |
+
+---
+
+## 📋 Comprehensive Blocklists
+สคริปต์นี้มาพร้อมกับฐานข้อมูลการบล็อกที่ครอบคลุมถึง:
+*   **Games:** Steam, Epic Games, Valorant, Garena (ROV, Free Fire), Roblox, Minecraft, Call of Duty, Apex Legends, ฯลฯ
+*   **Emulators:** BlueStacks, LDPlayer, Nox, MEmu, GameLoop
+*   **Websites:** เว็บเกม Browser (Y8, Poki, CrazyGames), Cloud Gaming (Xbox, Geforce Now), เว็บไซต์ที่ไม่เหมาะสม
+*   **Tools:** โปรแกรมบันทึกหน้าจอ (OBS), โปรแกรมโกง (Cheat Engine), VPN และ Remote Desktop ต่างๆ
 
 ---
 
